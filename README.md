@@ -475,6 +475,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/MadMax17-db/Leetcode_Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/MadMax17-db/Leetcode_Solutions/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/MadMax17-db/Leetcode_Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [3310-remove-methods-from-project](https://github.com/MadMax17-db/Leetcode_Solutions/tree/master/3310-remove-methods-from-project) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/MadMax17-db/Leetcode_Solutions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
